@@ -52,7 +52,6 @@ Always building. Always learning. <br/>
 
 **Backend, Deployment & MLOps**
 ![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=flat&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/streamlit-%23FF4B4B.svg?style=flat&logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=flat&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/aws%20(ECR%20%7C%20ECS%20%7C%20EC2)-%23232F3E.svg?style=flat&logo=amazonaws&logoColor=white)
