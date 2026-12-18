@@ -51,7 +51,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
 
----
+<br>
 
 <b>Contribution Streak</b>
 
