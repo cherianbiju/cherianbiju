@@ -2,7 +2,9 @@
 
 <p align="center"><a href="https://linkedin.com/in/cherian-biju">LinkedIn</a> &nbsp;·&nbsp; <a href="https://cherianbiju.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:cherianbiju52@gmail.com">Gmail</a></p>
 
-## About
+--- 
+
+About
 
 Python is where I start.  
 AI is where I experiment.  
