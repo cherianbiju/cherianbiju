@@ -6,6 +6,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="1280" alt="Technology stack tiles" style="width:100%;max-width:100%;height:auto"></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="630" alt="GitHub statistics towers" style="width:48%;margin-right:2%;max-width:100%;height:auto"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:48%;max-width:100%;height:auto"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="630" alt="GitHub statistics towers" style="width:47%;max-width:100%;height:auto"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:47%;max-width:100%;height:auto"></picture></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="1280" alt="Contribution calendar and streak" style="width:100%;max-width:100%;height:auto"></picture>
