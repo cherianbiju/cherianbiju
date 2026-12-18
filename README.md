@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://linkedin.com/in/cherian-biju">LinkedIn</a> &nbsp;·&nbsp; <a href="https://cherianbiju.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:cherianbiju52@gmail.com">Gmail</a></p>
 
---- 
+<br>
 
 <b>About</b>
 
@@ -10,7 +10,7 @@ Python is where I start. AI is where I experiment. <br>
 I build with RAG, LLMs, ML & data, taking projects from raw data to working apps. <br>
 More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
---- 
+<br>
 
 <b>Tech Stack</b>
 
