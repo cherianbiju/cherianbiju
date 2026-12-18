@@ -13,7 +13,7 @@
 
 ---
 
-<b>About</b>
+<b>ABOUT</b>
 
 Python is where I start. AI is where I experiment. <br>
 I build with RAG, LLMs, ML & data, taking projects from raw data to working apps. <br>
@@ -21,7 +21,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 ---
 
-<b>Tech Stack</b>
+<b>TECH STACK</b>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -46,7 +46,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 ---
 
-<b>Selected Work</b>
+<b>SELECTED WORK</b>
 
 #### <a href="https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG">Context-Aware AI Document Assistant</a>
 <small>
@@ -79,7 +79,7 @@ React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inve
 
 ---
 
-<b>Contribution Streak</b>
+<b>GITHUB STATS</b>
 
 <table>
 <tr>
