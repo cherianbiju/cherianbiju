@@ -3,6 +3,7 @@ import config from './config.json' with { type: 'json' };
 
 const token = process.env.GITHUB_TOKEN;
 if (!token) {
+  if (process.env.CI) throw new Error('GITHUB_TOKEN is required to fetch live profile data in CI.');
   console.log('GITHUB_TOKEN is not set; skipping GitHub data fetch.');
   process.exit(0);
 }
