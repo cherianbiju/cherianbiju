@@ -1,0 +1,104 @@
+{
+  "username": "cherianbiju",
+  "name": "Cherian Biju",
+  "role": "AI/ML Engineer building practical Generative AI and RAG applications",
+  "location": "Kerala, India",
+  "about": {
+    "heading": "About",
+    "lines": [
+      "Python is where I start.",
+      "AI is where I experiment.",
+      "I build with RAG, LLMs, ML & data,",
+      "taking projects from raw data to working apps.",
+      "More building, fewer buzzwords.",
+      "And a little vibe coding on the side."
+    ],
+    "alternate": [
+      "Hey, I'm Cherian Biju, an AI/ML developer who enjoys exploring what happens when code meets intelligence.",
+      "I like making machines do things they weren't originally built to do. From experimenting with models and building RAG pipelines to developing AI-powered applications, I'm interested in turning interesting ideas into things that actually work.",
+      "Always curious about what's next, and usually building something to find out."
+    ]
+  },
+  "stack": [
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "LangGraph",
+    "FAISS",
+    "Hugging Face",
+    "PyTorch",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "Docker",
+    "AWS",
+    "GitHub Actions",
+    "SQL",
+    "Streamlit",
+    "Gemini"
+  ],
+  "projects": [
+    {
+      "name": "AI Document Assistant",
+      "url": "https://github.com/cherianbiju",
+      "description": "Multi-document RAG assistant with semantic retrieval, conversational query rewriting and a FastAPI interface.",
+      "language": "Python",
+      "tags": [
+        "RAG",
+        "FastAPI",
+        "AWS"
+      ]
+    },
+    {
+      "name": "Review Rating Prediction",
+      "url": "https://github.com/cherianbiju",
+      "description": "Fine-tuned transformer models and benchmarked NLP approaches for five-class review rating prediction.",
+      "language": "Python",
+      "tags": [
+        "NLP",
+        "Transformers",
+        "PyTorch"
+      ]
+    },
+    {
+      "name": "Classic Cars Scraper",
+      "url": "https://github.com/cherianbiju",
+      "description": "Modular Scrapy crawler that extracts structured data from paginated classic car listings.",
+      "language": "Python",
+      "tags": [
+        "Scrapy",
+        "XPath",
+        "Data"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://cherianbiju.github.io",
+      "description": "Personal portfolio showcasing AI, machine learning and software projects.",
+      "language": "HTML",
+      "tags": [
+        "Portfolio",
+        "Web"
+      ]
+    }
+  ],
+  "accent": "#0969DA",
+  "photo": null,
+  "headerLinks": [
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/cherian-biju",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://cherianbiju.github.io",
+      "icon": "portfolio"
+    },
+    {
+      "label": "Gmail",
+      "url": "mailto:cherianbiju52@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
