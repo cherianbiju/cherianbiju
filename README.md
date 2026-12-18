@@ -46,6 +46,21 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 ---
 
+<b>Selected Work</b>
+
+### [Context-Aware AI Document Assistant](https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG)
+A multi-document RAG assistant for PDF, DOCX, and TXT files, with semantic search, follow-up questions, and a FastAPI interface. Includes LangSmith evaluation and Docker deployment setup for AWS.
+`Python` · `FastAPI` · `LangChain` · `FAISS` · `Gemini` · `Docker` · `AWS`
+
+### [Review Rating Prediction System](https://github.com/cherianbiju/Full-Stack-Automated-Review-Rating-System-)
+Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML, deep learning, and fine-tuned RoBERTa models, with predictions exposed through a REST API.
+`Python` · `NLP` · `Hugging Face` · `PyTorch` · `REST API`
+
+### [StockPilot Inventory System](https://github.com/cherianbiju/stockpilot-inventory-system)
+A full-stack inventory app for product management, stock transactions, low-stock tracking, and searchable movement history. [Live demo](https://stockpilot-inventory-system.vercel.app/).
+`React` · `FastAPI` · `PostgreSQL` · `SQLAlchemy`
+---
+
 <b>Coffee - Music - Coding</b>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
