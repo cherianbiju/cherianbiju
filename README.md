@@ -81,8 +81,6 @@ React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inve
 
 <b>GITHUB STATS</b>
 
-<h3>Contribution Graph</h3>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/cherianbiju/cherianbiju/output/github-contribution-grid-snake.svg"
        width="100%"
