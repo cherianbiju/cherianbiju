@@ -49,7 +49,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
---- 
+<br>
 
 <b>GitHub Stats</b>
 
@@ -58,6 +58,13 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 ![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
 ![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
 ![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
+
+<br>
+
+<b>Coffee - Music - Coding</b>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
+
 --- 
 
 <b>Contribution Streak</b>
@@ -66,9 +73,5 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
   <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="630" alt="GitHub Streak"/>
 </p>
 
---- 
 
-<b>Coffee - Music - Coding</b>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
 
