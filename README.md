@@ -1,10 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-    <img src="profile/cards/header-light.svg"
-         width="700"
-         alt="Hi, I'm Cherian Biju — AI/ML Developer"
-         style="width:70%;max-width:700px;height:auto">
+    <img src="profile/cards/header-light.svg" width="700" alt="Hi, I'm Cherian Biju — AI/ML Developer" style="width:70%;max-width:700px;height:auto">
   </picture>
 </p>
 
@@ -27,11 +24,10 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <b>Tech Stack</b>
 
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
@@ -53,7 +49,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <b>GitHub Stats</b>
 
-![Commits](https://img.shields.io/badge/Commits-3%2C552-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
 ![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
 ![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
