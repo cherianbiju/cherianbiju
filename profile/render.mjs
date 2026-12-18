@@ -31,4 +31,22 @@ cards.push(['stats',half,290,(c)=>{let out='<text x="30" y="43" font-size="21">G
 cards.push(['languages',half,290,()=>`<g transform="rotate(-6 195 106)"><svg x="20" y="33" width="350" height="146" viewBox="0 0 420 175">${coffeeBody}</svg></g><g transform="rotate(6 430 188)"><svg x="255" y="115" width="350" height="146" viewBox="0 0 420 175">${spotifyBody}</svg></g>`]);
 cards.push(['streak',W,330,(c)=>{let out='<text x="38" y="45" font-size="22">Contribution streak</text>';if(sample)out+='<text x="1090" y="44" class="sample">SAMPLE DATA</text>';let days=data.calendar.days||[];if(!days.length){days=Array.from({length:365},(_,i)=>({date:new Date(Date.UTC(2025,0,1+i)).toISOString().slice(0,10),contributionCount:(i*17%13===0)?2:0}));}const max=days.length, cols=Math.ceil(max/7),cw=690/cols,ch=126/7;days.forEach((d,i)=>{const x=35+Math.floor(i/7)*cw,y=75+(i%7)*ch,count=d.contributionCount||0;const level=count?Math.min(4,Math.ceil(count/4)):0;out+=`<rect class="sq" style="--i:${i}" x="${x.toFixed(2)}" y="${y}" width="${Math.max(3,cw-2)}" height="${ch-2}" rx="2" fill="${c.levels[level]}"/>`;});const longest=data.streak.longest||Math.max(1,days.filter(d=>d.contributionCount>0).length?7:0);out+=`<text x="780" y="105" font-size="16" class="muted">TOTAL CONTRIBUTIONS</text><text x="780" y="151" font-size="34">${data.calendar.total||0}</text><text x="780" y="203" font-size="16" class="muted">CURRENT STREAK</text><text x="780" y="245" font-size="30">${data.streak.current||0} days</text><text x="1010" y="203" font-size="16" class="muted">LONGEST</text><text x="1010" y="245" font-size="30">${longest} days</text><text x="780" y="276" font-size="13" class="muted">${escape(data.streak.longestStart||'sample')} → ${escape(data.streak.longestEnd||'sample')}</text>`;return out;}]);
 
-for(const c of cards)await card(...c);const lines=[];const img=(key,alt,w,style='width:100%')=>`<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${key}-dark.svg"><img src="profile/cards/${key}-light.svg" width="${w}" alt="${alt}" style="${style};max-width:100%;height:auto"></picture>`;lines.push(img('header','Hi, I’m Cherian Biju — AI/ML Developer',1280),`<p align="center">${(config.headerLinks||[]).map((link,i)=>`${i?' &nbsp;·&nbsp; ':''}<a href="${escape(link.url)}">${escape(link.label)}</a>`).join('')}</p>`,img('about','About Cherian: Python, AI and building RAG, LLM and data applications',1280),img('stack','Tech stack skill badges',1280),`<p align="center">${img('stats','GitHub statistics towers',630,'width:47%')}&nbsp;&nbsp;${img('languages','Coffee and music card',630,'width:47%')}</p>`,img('streak','Contribution calendar and streak',1280));await writeFile('README.md',lines.join('\n\n')+'\n');console.log(`Rendered ${cards.length} animated card pairs and README.md${sample?' with sample data':''}.`);
+for(const c of cards) await card(...c);
+const lines=[];
+const img=(key,alt,w,style='width:100%')=>`<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${key}-dark.svg"><img src="profile/cards/${key}-light.svg" width="${w}" alt="${alt}" style="${style};max-width:100%;height:auto"></picture>`;
+const count=value=>new Intl.NumberFormat('en-US').format(value||0);
+const aboutText=(config.about.lines||[]).join('  \n');
+const stackText=(config.stack||[]).join(', ');
+const statsText=[`- Commits: ${count(data.stats.commits)}`,`- Pull requests: ${count(data.stats.pullRequests)}`,`- Issues: ${count(data.stats.issues)}`,`- Stars: ${count(data.stats.stars)}`,`- Repositories: ${count(data.stats.repositories)}`].join('\n');
+const streakText=[`- Total contributions: ${count(data.calendar.total)}`,`- Current streak: ${count(data.streak.current)} days`,`- Longest streak: ${count(data.streak.longest)} days`].join('\n');
+lines.push(
+  img('header','Hi, I’m Cherian Biju — AI/ML Developer',1280),
+  `<p align="center">${(config.headerLinks||[]).map((link,i)=>`${i?' &nbsp;·&nbsp; ':''}<a href="${escape(link.url)}">${escape(link.label)}</a>`).join('')}</p>`,
+  `## About\n\n${aboutText}`,
+  `## Tech Stack\n\n${stackText}`,
+  `## GitHub Stats\n\n${statsText}`,
+  `## Contribution Streak\n\n${streakText}`,
+  `## Coffee & Music\n\n<p align="center">${img('languages','Coffee and music card',630,'width:50%')}</p>`
+);
+await writeFile('README.md',lines.join('\n\n')+'\n');
+console.log(`Rendered ${cards.length} animated card pairs and README.md${sample?' with sample data':''}.`);

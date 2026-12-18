@@ -2,10 +2,33 @@
 
 <p align="center"><a href="https://linkedin.com/in/cherian-biju">LinkedIn</a> &nbsp;·&nbsp; <a href="https://cherianbiju.github.io">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:cherianbiju52@gmail.com">Gmail</a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="1280" alt="About Cherian: Python, AI and building RAG, LLM and data applications" style="width:100%;max-width:100%;height:auto"></picture>
+## About
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="1280" alt="Tech stack skill badges" style="width:100%;max-width:100%;height:auto"></picture>
+Python is where I start.  
+AI is where I experiment.  
+I build with RAG, LLMs, ML & data,  
+taking projects from raw data to working apps.  
+More building, fewer buzzwords.  
+And a little vibe coding on the side.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="630" alt="GitHub statistics towers" style="width:47%;max-width:100%;height:auto"></picture>&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:47%;max-width:100%;height:auto"></picture></p>
+## Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="1280" alt="Contribution calendar and streak" style="width:100%;max-width:100%;height:auto"></picture>
+Python, NumPy, Pandas, scikit-learn, PyTorch, TensorFlow, Keras, LangChain, LangGraph, Hugging Face, FastAPI, Swagger, PostgreSQL, SQLAlchemy, Docker, AWS, Git, GitHub
+
+## GitHub Stats
+
+- Commits: 3,546
+- Pull requests: 0
+- Issues: 0
+- Stars: 2
+- Repositories: 16
+
+## Contribution Streak
+
+- Total contributions: 164
+- Current streak: 3 days
+- Longest streak: 3 days
+
+## Coffee & Music
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
