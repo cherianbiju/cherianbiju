@@ -2,9 +2,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
     <img src="profile/cards/header-light.svg"
-         width="900"
+         width="700"
          alt="Hi, I'm Cherian Biju — AI/ML Developer"
-         style="width:85%;max-width:900px;height:auto">
+         style="width:70%;max-width:700px;height:auto">
   </picture>
 </p>
 
