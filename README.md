@@ -48,17 +48,19 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <b>Selected Work</b>
 
-### [Context-Aware AI Document Assistant](https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG)
-A multi-document RAG assistant for PDF, DOCX, and TXT files, with semantic search, follow-up questions, and a FastAPI interface. Includes LangSmith evaluation and Docker deployment setup for AWS.
-`Python` · `FastAPI` · `LangChain` · `FAISS` · `Gemini` · `Docker` · `AWS`
+<div>
+  <h4><a href="https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG">Context-Aware AI Document Assistant</a></h4>
+  <p><sub>A multi-document RAG assistant for PDF, DOCX, and TXT files, with semantic search, follow-up questions, and a FastAPI interface. Includes LangSmith evaluation and Docker deployment setup for AWS.</sub></p>
+  <sub><code>Python</code> · <code>FastAPI</code> · <code>LangChain</code> · <code>FAISS</code> · <code>Gemini</code> · <code>Docker</code> · <code>AWS</code></sub>
 
-### [Review Rating Prediction System](https://github.com/cherianbiju/Full-Stack-Automated-Review-Rating-System-)
-Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML, deep learning, and fine-tuned RoBERTa models, with predictions exposed through a REST API.
-`Python` · `NLP` · `Hugging Face` · `PyTorch` · `REST API`
+  <h4><a href="https://github.com/cherianbiju/Full-Stack-Automated-Review-Rating-System-">Review Rating Prediction System</a></h4>
+  <p><sub>Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML, deep learning, and fine-tuned RoBERTa models, with predictions exposed through a REST API.</sub></p>
+  <sub><code>Python</code> · <code>NLP</code> · <code>Hugging Face</code> · <code>PyTorch</code> · <code>REST API</code></sub>
 
-### [StockPilot Inventory System](https://github.com/cherianbiju/stockpilot-inventory-system)
-A full-stack inventory app for product management, stock transactions, low-stock tracking, and searchable movement history. [Live demo](https://stockpilot-inventory-system.vercel.app/).
-`React` · `FastAPI` · `PostgreSQL` · `SQLAlchemy`
+  <h4><a href="https://github.com/cherianbiju/stockpilot-inventory-system">StockPilot Inventory System</a></h4>
+  <p><sub>A full-stack inventory app for product management, stock transactions, low-stock tracking, and searchable movement history. <a href="https://stockpilot-inventory-system.vercel.app/">Live demo</a>.</sub></p>
+  <sub><code>React</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>SQLAlchemy</code></sub>
+</div>
 
 ---
 
