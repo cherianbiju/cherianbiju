@@ -54,20 +54,18 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <b>Contribution Streak</b>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-contribution-grid-snake-dark.svg">
-    <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
-  </picture>
-</p>
-
----
-
-<b>GitHub Stats</b>
-
-![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white)
-![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white)
-![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white)
-![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white)
+<table>
+<tr>
+<td valign="middle" width="60%">
+  <img src="https://raw.githubusercontent.com/cherianbiju/cherianbiju/output/github-contribution-grid-snake.svg" width="100%">
+</td>
+<td valign="middle" width="40%" align="center">
+  <img src="https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white">
+</td>
+</tr>
+</table>
 
