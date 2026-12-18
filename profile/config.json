@@ -6,18 +6,9 @@
   "about": {
     "heading": "About",
     "lines": [
-      "Python is where I start.",
-      "AI is where I experiment.",
-      "I build with RAG, LLMs, ML & data,",
-      "taking projects from raw data to working apps.",
-      "More building, fewer buzzwords.",
-      "And a little vibe coding on the side."
+      "Python is where I start."
     ],
-    "alternate": [
-      "Hey, I'm Cherian Biju, an AI/ML developer who enjoys exploring what happens when code meets intelligence.",
-      "I like making machines do things they weren't originally built to do. From experimenting with models and building RAG pipelines to developing AI-powered applications, I'm interested in turning interesting ideas into things that actually work.",
-      "Always curious about what's next, and usually building something to find out."
-    ]
+    "alternate": []
   },
   "stack": [
     "Python",
