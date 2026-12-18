@@ -47,16 +47,6 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <br>
 
-<b>GitHub Stats</b>
-
-![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
-![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
-![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
-
-<br>
-
 <b>Coffee - Music - Coding</b>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
@@ -71,3 +61,14 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
     <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
   </picture>
 </p>
+
+<br>
+
+<b>GitHub Stats</b>
+
+![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
+![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
+
