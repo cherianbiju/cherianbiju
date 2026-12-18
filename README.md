@@ -4,7 +4,7 @@
 
 --- 
 
-<h2><b>About</b></h2>
+<h2>About</h2>
 
 Python is where I start.  
 AI is where I experiment.  
