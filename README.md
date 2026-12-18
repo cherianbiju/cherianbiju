@@ -81,18 +81,19 @@ React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inve
 
 <b>GITHUB STATS</b>
 
-<table>
-  <tr>
-    <td valign="middle" width="60%">
-      <img src="https://raw.githubusercontent.com/cherianbiju/cherianbiju/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake">
-    </td>
-    <td valign="middle" width="40%" align="center">
-      <img src="https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white" alt="Commits: 3,571">
-      <img src="https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white" alt="Pull requests: 0">
-      <img src="https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white" alt="Issues: 0">
-      <img src="https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white" alt="Stars: 2">
-      <img src="https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white" alt="Repositories: 16">
-    </td>
-  </tr>
-</table>
+<h3>Contribution Graph</h3>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cherianbiju/cherianbiju/output/github-contribution-grid-snake.svg"
+       width="100%"
+       alt="GitHub contribution snake">
+</p>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white" alt="Commits: 3,571">
+  <img src="https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white" alt="Pull requests: 0">
+  <img src="https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white" alt="Issues: 0">
+  <img src="https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white" alt="Stars: 2">
+  <img src="https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white" alt="Repositories: 16">
+</p>
