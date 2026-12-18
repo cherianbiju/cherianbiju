@@ -39,12 +39,11 @@ More building, fewer buzzwords. And a little vibe coding on the side.
 
 <b>GitHub Stats</b>
 
-- Commits: 3,552
-- Pull requests: 0
-- Issues: 0
-- Stars: 2
-- Repositories: 16
-
+![Commits](https://img.shields.io/badge/Commits-3%2C552-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
+![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
 --- 
 
 <b>Contribution Streak</b>
