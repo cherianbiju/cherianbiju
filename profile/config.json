@@ -29,6 +29,8 @@
     "FastAPI",
     "Swagger",
     "PostgreSQL",
+    "MongoDB",
+    "Pinecone",
     "SQLAlchemy",
     "Docker",
     "AWS",
