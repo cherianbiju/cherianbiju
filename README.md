@@ -65,13 +65,13 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
 
---- 
+---
 
 <b>Contribution Streak</b>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="630" alt="GitHub Streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-contribution-grid-snake-dark.svg">
+    <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
+  </picture>
 </p>
-
-
-
