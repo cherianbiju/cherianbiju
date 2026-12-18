@@ -66,9 +66,9 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <b>GitHub Stats</b>
 
-![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
-![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
-![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
+![Commits](https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white)
+![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white)
 
