@@ -12,7 +12,7 @@
 </p>
 
 <br>
-<br>
+---
 
 <b>About</b>
 
@@ -21,6 +21,7 @@ I build with RAG, LLMs, ML & data, taking projects from raw data to working apps
 More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 <br>
+---
 
 <b>Tech Stack</b>
 
@@ -46,12 +47,14 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 <br>
+---
 
 <b>Coffee - Music - Coding</b>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
 
 <br>
+---
 
 <b>Contribution Streak</b>
 
@@ -63,6 +66,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 </p>
 
 <br>
+---
 
 <b>GitHub Stats</b>
 
