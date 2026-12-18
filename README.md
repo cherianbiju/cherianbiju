@@ -6,12 +6,8 @@
 
 <b>About</b>
 
-Python is where I start.  
-AI is where I experiment.  
-I build with RAG, LLMs, ML & data,  
-taking projects from raw data to working apps.  
-More building, fewer buzzwords.  
-And a little vibe coding on the side.
+Python is where I start. AI is where I experiment. I build with RAG, LLMs, ML & data, taking projects from raw data to working apps.  
+More building, fewer buzzwords. And a little vibe coding on the side.
 
 --- 
 
@@ -21,7 +17,7 @@ And a little vibe coding on the side.
 
 --- 
 
-## GitHub Stats
+<b>GitHub Stats</b>
 
 - Commits: 3,552
 - Pull requests: 0
@@ -37,6 +33,7 @@ And a little vibe coding on the side.
 
 --- 
 
+<b>Coffee - Music - Coding</b>
+
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="630" alt="Coffee and music card" style="width:50%;max-width:100%;height:auto"></picture></p>
 
---- 
