@@ -48,7 +48,9 @@ More building, fewer buzzwords. And a little vibe coding on the side.
 
 <b>Contribution Streak</b>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="630" alt="Contribution streak summary" style="width:50%;max-width:100%;height:auto"></picture></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="630" alt="GitHub Streak"/>
+</p>
 
 --- 
 
