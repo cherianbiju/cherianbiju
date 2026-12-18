@@ -59,6 +59,7 @@ Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML,
 ### [StockPilot Inventory System](https://github.com/cherianbiju/stockpilot-inventory-system)
 A full-stack inventory app for product management, stock transactions, low-stock tracking, and searchable movement history. [Live demo](https://stockpilot-inventory-system.vercel.app/).
 `React` · `FastAPI` · `PostgreSQL` · `SQLAlchemy`
+
 ---
 
 <b>Coffee - Music - Coding</b>
