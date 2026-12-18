@@ -6,8 +6,7 @@
 
 <b>About</b>
 
-Python is where I start. AI is where I experiment. I build with RAG, LLMs, ML & data, taking projects from raw data to working apps.  
-More building, fewer buzzwords. And a little vibe coding on the side.
+Python is where I start. AI is where I experiment. I build with RAG, LLMs, ML & data, taking projects from raw data to working apps. More building, fewer buzzwords. And a little vibe coding on the side.
 
 --- 
 
