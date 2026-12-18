@@ -51,16 +51,16 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 #### <a href="https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG">Context-Aware AI Document Assistant</a>
 <small>
 A multi-document RAG assistant for PDF, DOCX, and TXT files, with semantic search, follow-up questions, and a FastAPI interface. Includes LangSmith evaluation and Docker deployment setup for AWS.
-<br>
-Python · FastAPI · LangChain · FAISS · Gemini · Docker · AWS
 </small>
+
+`Python` · `FastAPI` · `LangChain` · `FAISS` · `Gemini` · `Docker` · `AWS`
 
 #### <a href="https://github.com/cherianbiju/Full-Stack-Automated-Review-Rating-System-">Review Rating Prediction System</a>
 <small>
 Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML, deep learning, and fine-tuned RoBERTa models, with predictions exposed through a REST API.
-<br>
-Python · NLP · Hugging Face · PyTorch · REST API
 </small>
+
+`Python` · `NLP` · `Hugging Face` · `PyTorch` · `REST API`
 
 #### <a href="https://github.com/cherianbiju/stockpilot-inventory-system">StockPilot Inventory System</a>
 <small>
