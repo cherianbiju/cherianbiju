@@ -11,18 +11,17 @@
   <a href="mailto:cherianbiju52@gmail.com">Gmail</a>
 </p>
 
-<br>
-<br>
+---
 
-<b>About</b>
+<b>ABOUT</b>
 
 Python is where I start. AI is where I experiment. <br>
 I build with RAG, LLMs, ML & data, taking projects from raw data to working apps. <br>
 More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
-<br>
+---
 
-<b>Tech Stack</b>
+<b>TECH STACK</b>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -45,17 +44,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-<br>
-
-<b>GitHub Stats</b>
-
-![Commits](https://img.shields.io/badge/Commits-3%2C590-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
-![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
-![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
-![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
-
-<br>
+---
 
 <b>Coffee - Music - Coding</b>
 
@@ -63,7 +52,7 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
 ---
 
-<b>Contribution Streak</b>
+<b>GITHUB STATS</b>
 
 <p align="center">
   <picture>
@@ -71,3 +60,13 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
     <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
   </picture>
 </p>
+
+
+
+![Commits](https://img.shields.io/badge/Commits-3%2C590-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
+![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
+
+
