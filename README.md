@@ -11,17 +11,18 @@
   <a href="mailto:cherianbiju52@gmail.com">Gmail</a>
 </p>
 
----
+<br>
+<br>
 
-<b>ABOUT</b>
+<b>About</b>
 
 Python is where I start. AI is where I experiment. <br>
 I build with RAG, LLMs, ML & data, taking projects from raw data to working apps. <br>
 More building, fewer buzzwords. And a little vibe coding on the side.<br>
 
----
+<br>
 
-<b>TECH STACK</b>
+<b>Tech Stack</b>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
@@ -44,34 +45,17 @@ More building, fewer buzzwords. And a little vibe coding on the side.<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
----
-
-<b>SELECTED WORK</b>
-
-#### <a href="https://github.com/cherianbiju/Context-Aware-AI-Document-Assistant-Using-RAG">Context-Aware AI Document Assistant</a>
-<small>
-A multi-document RAG assistant for PDF, DOCX, and TXT files, with semantic search, follow-up questions, and a FastAPI interface. Includes LangSmith evaluation and Docker deployment setup for AWS.
-</small>
-
-`Python` · `FastAPI` · `LangChain` · `FAISS` · `Gemini` · `Docker` · `AWS`
-
-#### <a href="https://github.com/cherianbiju/Full-Stack-Automated-Review-Rating-System-">Review Rating Prediction System</a>
-<small>
-Predicts one-to-five-star ratings from product reviews. Benchmarks classical ML, deep learning, and fine-tuned RoBERTa models, with predictions exposed through a REST API.
-</small>
-
-`Python` · `NLP` · `Hugging Face` · `PyTorch` · `REST API`
-
-#### <a href="https://github.com/cherianbiju/stockpilot-inventory-system">StockPilot Inventory System</a>
-<small>
-A full-stack inventory app for product management, stock transactions, low-stock tracking, and searchable movement history.
 <br>
-React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inventory-system.vercel.app/">Live Demo</a>
-</small>
 
-`React` · `FastAPI` · `PostgreSQL` · `SQLAlchemy`
+<b>GitHub Stats</b>
 
----
+![Commits](https://img.shields.io/badge/Commits-3%2C590-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Pull Requests](https://img.shields.io/badge/Pull_Requests-0-238636?style=for-the-badge&logo=github&logoColor=white)
+![Issues](https://img.shields.io/badge/Issues-0-8957E5?style=for-the-badge&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars-2-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Repositories](https://img.shields.io/badge/Repositories-16-0969DA?style=for-the-badge&logo=github&logoColor=white)
+
+<br>
 
 <b>Coffee - Music - Coding</b>
 
@@ -79,19 +63,11 @@ React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inve
 
 ---
 
-<b>GITHUB STATS</b>
+<b>Contribution Streak</b>
 
 <p align="center">
-  <img src="profile/cards/github-contribution-grid-snake-dark.svg"
-       width="100%"
-       alt="GitHub contribution snake">
-</p>
-
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Commits-3%2C571-F05032?style=flat-square&logo=git&logoColor=white" alt="Commits: 3,571">
-  <img src="https://img.shields.io/badge/Pull_Requests-0-238636?style=flat-square&logo=github&logoColor=white" alt="Pull requests: 0">
-  <img src="https://img.shields.io/badge/Issues-0-8957E5?style=flat-square&logo=github&logoColor=white" alt="Issues: 0">
-  <img src="https://img.shields.io/badge/Stars-2-E3B341?style=flat-square&logo=github&logoColor=white" alt="Stars: 2">
-  <img src="https://img.shields.io/badge/Repositories-16-0969DA?style=flat-square&logo=github&logoColor=white" alt="Repositories: 16">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-contribution-grid-snake-dark.svg">
+    <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
+  </picture>
 </p>
