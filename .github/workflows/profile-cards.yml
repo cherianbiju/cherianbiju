@@ -34,7 +34,7 @@ jobs:
             profile/cards/github-contribution-grid-snake.svg
             profile/cards/github-contribution-grid-snake-dark.svg?palette=github-dark
       - run: |
-          git add README.md profile/cards
+          git add profile/cards
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
