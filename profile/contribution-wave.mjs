@@ -36,13 +36,10 @@ export function renderWave(days, mode) {
     const day = week.find(d => d.date.endsWith('-01'));
     return day ? `<text x="${left + i * step}" y="40" font-size="10" fill="${muted}">${new Date(`${day.date}T00:00:00Z`).toLocaleString('en-US', { month: 'short', timeZone: 'UTC' })}</text>` : '';
   }).join('');
-  const total = ordered.every(day => day.contributionCount != null)
-    ? ordered.reduce((sum, day) => sum + day.contributionCount, 0) : null;
-  const totalLabel = total == null ? '' : `${total.toLocaleString('en-US')} contributions`;
   const legend = colors.map((color, i) => `<rect x="${width - 99 + i * 14}" y="145" width="10" height="10" rx="2" fill="${color}" />`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 170" width="${width}" height="170" role="img" aria-label="GitHub contribution wave">
 <rect x="1" y="1" width="${width - 2}" height="168" rx="12" fill="${bg}" stroke="${border}" />
-<g font-family="Arial,Segoe UI,sans-serif"><text x="${width - 12}" y="23" text-anchor="end" font-size="12" fill="${muted}">${totalLabel}</text>${months}${labels}${cells.join('')}<text x="${width - 128}" y="153" font-size="10" fill="${muted}">Less</text>${legend}<text x="${width - 23}" y="153" font-size="10" fill="${muted}">More</text></g></svg>`;
+<g font-family="Arial,Segoe UI,sans-serif">${months}${labels}${cells.join('')}<text x="${width - 128}" y="153" font-size="10" fill="${muted}">Less</text>${legend}<text x="${width - 23}" y="153" font-size="10" fill="${muted}">More</text></g></svg>`;
 }
 
 if (process.argv[1] && new URL(import.meta.url).pathname === process.argv[1]) {
