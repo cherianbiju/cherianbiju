@@ -26,13 +26,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: npm run render
-      - name: Generate animated contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: cherianbiju
-          outputs: |
-            profile/cards/github-contribution-grid-snake.svg
-            profile/cards/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Render contribution wave
+        run: node profile/contribution-wave.mjs
       - run: |
           git add profile/cards
           if ! git diff --cached --quiet; then

@@ -83,8 +83,8 @@ React · FastAPI · PostgreSQL · SQLAlchemy · <a href="https://stockpilot-inve
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/github-contribution-grid-snake-dark.svg">
-    <img src="profile/cards/github-contribution-grid-snake.svg" width="700" alt="Animated GitHub contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/contribution-wave-dark.svg">
+    <img src="profile/cards/contribution-wave-light.svg" width="700" alt="Animated GitHub contribution wave">
   </picture>
 </p>
 
